@@ -58,7 +58,7 @@ function displayData(arr,  sectionId) {
     
     const name = document.createElement("h2");
     name.classList.add("name");
-    name.innerText =item.name;  
+    name.innerText =item.title || item.name;  
   
     movieDiv.append(image, name);
     section.append(movieDiv);
